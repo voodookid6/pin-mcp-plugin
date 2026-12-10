@@ -1,0 +1,17 @@
+{
+  "name": "mcp-pin",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voodookid6/pin-mcp-plugin.git"
+  },
+  "main": "mcp-pin.ts",
+  "type": "module",
+  "exports": {
+    ".": "./mcp-pin.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.0"
+  }
+}
